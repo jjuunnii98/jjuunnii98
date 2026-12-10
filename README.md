@@ -116,8 +116,6 @@ Cox Proportional Hazards and Accelerated Failure Time Models — KOSPI/KOSDAQ Pa
 
 <a href="https://github.com/jjuunnii98/survival-analysis-finance"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-krx-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-krx-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-krx-dark.svg" /><img src="./assets/project-krx-light.svg" width="49.5%" alt="krx" /></picture></a> <a href="https://huggingface.co/JUNIXION"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-lm-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-lm-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-lm-dark.svg" /><img src="./assets/project-lm-light.svg" width="49.5%" alt="lm" /></picture></a>
 <br>
-<a href="https://github.com/jjuunnii98/crypto-risk-scoring-demo"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-crypto-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-crypto-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-crypto-dark.svg" /><img src="./assets/project-crypto-light.svg" width="49.5%" alt="crypto" /></picture></a> <a href="https://github.com/jjuunnii98/end-to-end-ml-analytics-system"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-e2e-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-e2e-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-e2e-dark.svg" /><img src="./assets/project-e2e-light.svg" width="49.5%" alt="e2e" /></picture></a>
-<br>
 <a href="https://survival-api.onrender.com/docs"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-grad-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-grad-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-grad-dark.svg" /><img src="./assets/project-grad-light.svg" width="49.5%" alt="grad" /></picture></a> <a href="https://github.com/jjuunnii98/sql-analytics-portfolio"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-sql-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-sql-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-sql-dark.svg" /><img src="./assets/project-sql-light.svg" width="49.5%" alt="sql" /></picture></a>
 
 <details>
@@ -132,14 +130,6 @@ Code for the SSRN paper above. 365 KRX firms, 2000–2023, 43.3% event rate. Kap
 **JunixionLM** *(private · personal research)*  
 A decoder-only Transformer written from scratch in PyTorch, with no pre-trained weights: RMSNorm, RoPE, Grouped Query Attention, KV cache and a SwiGLU FFN. Three sizes (about 14M, 162M and 489M). The 162M model was trained on 817M tokens (wikitext-103 and Korean/English Wikipedia) to step 50,000, avg loss 1.6946, on Kaggle T4 ×2.  
 <sub>PyTorch · Python · Hugging Face</sub>
-
-**[Crypto Drawdown Survival Demo](https://github.com/jjuunnii98/crypto-risk-scoring-demo)**  
-A Cox PH model for 24-hour drawdowns (> 3%) on live Binance data, C-index 0.862. 16 features (RSI, Bollinger, MACD, VWAP gap, ATR, Garman-Klass, Sortino, rolling MDD, funding-rate z-score). 40 passing tests.  
-<sub>Python · FastAPI · lifelines</sub>
-
-**[End-to-End ML Analytics System](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)**  
-Telco churn prediction as a production ML system. Random Forest (ROC-AUC 0.83) with data validation, feature engineering, artifact-based inference and a Dockerized FastAPI.  
-<sub>Python · scikit-learn · Docker</sub>
 
 **[Graduate ML Portfolio](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>  
 Breast cancer survival analysis on METABRIC (1,353 patients). Penalized Cox PH, validation C-index 0.638, deployed as a FastAPI service.  

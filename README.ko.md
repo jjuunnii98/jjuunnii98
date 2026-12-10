@@ -116,8 +116,6 @@ Cox 비례위험 모형과 가속실패시간(AFT) 모형 — KOSPI/KOSDAQ 패�
 
 <a href="https://github.com/jjuunnii98/survival-analysis-finance"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-krx-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-krx-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-krx-ko-dark.svg" /><img src="./assets/project-krx-ko-light.svg" width="49.5%" alt="krx" /></picture></a> <a href="https://huggingface.co/JUNIXION"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-lm-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-lm-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-lm-ko-dark.svg" /><img src="./assets/project-lm-ko-light.svg" width="49.5%" alt="lm" /></picture></a>
 <br>
-<a href="https://github.com/jjuunnii98/crypto-risk-scoring-demo"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-crypto-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-crypto-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-crypto-ko-dark.svg" /><img src="./assets/project-crypto-ko-light.svg" width="49.5%" alt="crypto" /></picture></a> <a href="https://github.com/jjuunnii98/end-to-end-ml-analytics-system"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-e2e-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-e2e-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-e2e-ko-dark.svg" /><img src="./assets/project-e2e-ko-light.svg" width="49.5%" alt="e2e" /></picture></a>
-<br>
 <a href="https://survival-api.onrender.com/docs"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-grad-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-grad-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-grad-ko-dark.svg" /><img src="./assets/project-grad-ko-light.svg" width="49.5%" alt="grad" /></picture></a> <a href="https://github.com/jjuunnii98/sql-analytics-portfolio"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-sql-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/project-sql-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/project-sql-ko-dark.svg" /><img src="./assets/project-sql-ko-light.svg" width="49.5%" alt="sql" /></picture></a>
 
 <details>
@@ -132,14 +130,6 @@ Cox 비례위험 모형과 가속실패시간(AFT) 모형 — KOSPI/KOSDAQ 패�
 **JunixionLM** *(비공개 · 개인 연구)*
 사전학습 가중치 없이 PyTorch로 처음부터 짠 디코더 Transformer: RMSNorm, RoPE, GQA, KV 캐시, SwiGLU. 크기 세 가지(약 1,400만·1억 6,200만·4억 8,900만). 1억 6,200만 모델을 8억 1,700만 토큰(wikitext-103, 한국어·영어 위키백과)으로 50,000 스텝까지 학습, 평균 손실 1.6946(Kaggle T4 ×2).
 <sub>PyTorch · Python · Hugging Face</sub>
-
-**[암호화폐 하락 생존분석 데모](https://github.com/jjuunnii98/crypto-risk-scoring-demo)**
-실시간 Binance 데이터로 24시간 안 3% 넘는 하락을 예측하는 Cox PH 모형, C-index 0.862. 특성 16개, 테스트 40개 통과.
-<sub>Python · FastAPI · lifelines</sub>
-
-**[엔드투엔드 ML 분석 시스템](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)**
-통신사 고객 이탈 예측을 실제 서비스처럼. 랜덤 포레스트(ROC-AUC 0.83), 데이터 검증부터 Docker FastAPI까지.
-<sub>Python · scikit-learn · Docker</sub>
 
 **[대학원 ML 포트폴리오](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>
 METABRIC 유방암 생존분석(환자 1,353명). 벌점 Cox PH, 검증 C-index 0.638, FastAPI 서비스로 배포.
