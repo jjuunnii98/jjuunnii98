@@ -20,11 +20,15 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/roadmap-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/roadmap-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-ko-dark.svg" /><img src="./assets/roadmap-ko-light.svg" width="100%" alt="날봄 출시 길: TestFlight 베타, 2026년 11월 22일 출시, 12월 5일 1.0.4 중국어 번체 추가, 다음은 정기 업데이트, 2027년 두 번째 앱" /></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-ko-dark.svg" /><img src="./assets/kpi-ko-light.svg" width="100%" alt="공휴일 150개 넘는 나라, 기기 4종, 언어 5개, 종단간 암호화 공유, 날봄 커밋 745개" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-ko-dark.svg" /><img src="./assets/kpi-ko-light.svg" width="100%" alt="공휴일 150개 넘는 나라, 기기 4종, 언어 5개, 종단간 암호화 공유, 날봄 커밋 1,250개 넘게" /></picture>
 
 <br>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-nalbom-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-nalbom-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-nalbom-ko-dark.svg" /><img src="./assets/section-nalbom-ko-light.svg" width="100%" alt="02 Nalbom" /></picture>
+
+<a href="https://www.junixion.com/nalbom"><img src="./assets/showcase-ko.webp" width="100%" alt="아이폰의 날봄: 한 줄로 일정 넣기, 홈 화면 위젯, 한 해 공휴일 한눈에, 종단간 암호화로 함께 보는 D-day" /></a>
+
+<a href="https://www.junixion.com/nalbom"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/cta-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/cta-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-ko-dark.svg" /><img src="./assets/cta-ko-light.svg" width="100%" alt="날봄 받기: 아이폰, 아이패드, 맥, 안드로이드. 무료, 평생 이용권은 한 번 결제" /></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-nalbom-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-ko-dark.svg" /><img src="./assets/lead-nalbom-ko-light.svg" width="100%" alt="날봄은 챙겨야 할 날, 캘린더, 하루 메모, 직장인 도구를 한 앱에 담고 홈 화면과 잠금화면에 보여 줍니다. 아이폰, 아이패드, 맥(Apple 실리콘), 안드로이드에서 쓸 수 있어요." /></picture>
 
@@ -37,13 +41,13 @@
 
 | 영역 | 한 일 |
 |---|---|
-| **기본은 기기 안** | 모든 기록은 휴대폰 안 SQLite에 저장해요(데이터 구조 변경 54번). 기본 기능은 계정 없이 다 돼요. 광고·분석 도구·AI 호출이 없어요. |
-| **서버는 꼭 필요한 곳만** | 서울 리전의 작은 Supabase 프로젝트를 공휴일 표 업데이트, 함께 공간, D-day 웹 링크에만 써요. 행 단위 보안(RLS), 익명 로그인, Edge Function 4개, 남용 제한, 7일 뒤 지우기. |
+| **기본은 기기 안** | 기록은 기기 안 SQLite에 저장해요(데이터 구조 변경 64번). 기본 기능은 계정 없이 다 돼요. 광고·분석 도구·AI 호출이 없어요. |
+| **서버는 꼭 필요한 곳만** | 서울 리전의 작은 Supabase 프로젝트를 공휴일 표 업데이트, 함께 공간, D-day 웹 링크에만 써요. 행 단위 보안(RLS), 익명 로그인, Edge Function, 남용 제한, 7일 뒤 지우기. |
 | **암호화** | 함께 보는 기록과 사진은 올리기 전에 기기에서 OS 기본 AES-GCM으로 암호화해요. 서버에는 암호문만 남아요. 공간 열쇠는 세대별 열쇠 묶음으로 교체해요. |
-| **iCloud 동기화** | 사용자 본인 CloudKit 개인 DB에서 `CKSyncEngine`으로 맞추는 Swift 모듈. 사진·음성 메모는 Wi-Fi에서만 맞춰요. |
-| **네이티브 코드** | Swift·Kotlin으로 만든 모듈과 확장 10개: 위젯, 공유 확장, 실시간 현황, 안드로이드 실시간 알림, CloudKit 동기화, OS 암호화, 장소 찾기, 근무표 사진 읽기. |
-| **품질** | 빌드마다 테스트 스크립트 70개와 타입 검사를 돌려요. 시뮬레이터에서 출시용(Release) 빌드로 한 번 더 확인하고, 올리기 전에 아카이브를 열어 점검해요. 충돌 보고(Sentry)는 사용자가 켤 때만, 개인 정보 칸은 지워서 받아요. |
-| **출시** | iOS와 안드로이드를 같은 빌드 번호로 함께 내요. TestFlight·Google Play 출시 노트는 한국어·영어·일본어로 써요. |
+| **동기화·백업** | 사용자 본인 CloudKit 개인 DB에서 `CKSyncEngine`으로 맞추는 Swift 모듈, 원하면 구글 드라이브 백업. 사진·음성 메모는 Wi-Fi에서만 맞춰요. |
+| **네이티브 코드** | Swift·Kotlin 네이티브 모듈 9개와 위젯·공유 확장: 실시간 현황, 안드로이드 실시간 알림, CloudKit 동기화, 드라이브 백업, OS 암호화, 장소 찾기, 근무표 사진 읽기. |
+| **품질** | 빌드마다 테스트 스크립트 116개와 타입 검사를 돌려요. 시뮬레이터에서 출시용(Release) 빌드로 한 번 더 확인하고, 올리기 전에 아카이브를 열어 점검해요. 충돌 보고는 사용자가 켤 때만, 개인 정보 칸은 지워서 받아요. |
+| **출시** | iOS와 안드로이드를 같은 빌드 번호로 App Store와 Google Play에 함께 내요. |
 
 </details>
 
@@ -53,20 +57,20 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-web-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-web-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-web-ko-dark.svg" /><img src="./assets/lead-web-ko-light.svg" width="100%" alt="회사 웹사이트입니다. 직접 만들고 운영해요. 비공개 저장소이고 GitHub와 GitLab에 함께 올려요." /></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/web-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/web-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/web-ko-dark.svg" /><img src="./assets/web-ko-light.svg" width="100%" alt="junixion.com: 3개 언어, 날봄 소개, 앱에 맞춘 법적 문서, 비밀 초대 링크, 작고 조용하게, 바꿀 때마다 검사" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/web-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/web-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/web-ko-dark.svg" /><img src="./assets/web-ko-light.svg" width="100%" alt="junixion.com: 5개 언어, 날봄 소개, 앱에 맞춘 법적 문서, 비밀 초대 링크, 작고 조용하게, 바꿀 때마다 검사" /></picture>
 
 <details>
 <summary><kbd>웹사이트 자세히</kbd></summary>
 
 <br>
 
-- **3개 언어**: 한국어·영어·일본어. 머리글에서 언어를 바꾸고, 일본어는 줄바꿈과 글꼴을 따로 맞췄어요.
-- **날봄 소개**: 기능 소개, 실제 앱 화면(라이트·다크, 3개 언어), 요금표, 자주 묻는 질문.
-- **앱에 맞춘 법적 문서**: 날봄 개인정보처리방침과 이용약관을 3개 언어로, 앱 빌드마다 함께 고쳐요. 사용자에게 불리한 내용은 파란 굵은 글씨로, 문장마다 줄을 바꿔요.
+- **5개 언어**: 한국어·영어·일본어·스페인어·중국어 번체. 머리글에서 언어를 바꿔요.
+- **날봄 소개**: 기능 소개, 실제 앱 화면, 요금표, 도움말과 자주 묻는 질문.
+- **앱에 맞춘 법적 문서**: 날봄 개인정보처리방침과 이용약관을 앱 빌드마다 함께 고쳐요. 사용자에게 불리한 내용은 파란 굵은 글씨로, 문장마다 줄을 바꿔요.
 - **초대·D-day 링크**: `#` 뒤 비밀 열쇠는 브라우저 안에서만 써요. 분석 도구·입력 폼·리퍼러 없음, 검색 제외.
 - **작고 조용하게**: 자체 DB 없음, 방문 통계 없음(속도 측정만), 라이트·다크 모드.
 - **바꿀 때마다 검사**: GitLab CI가 타입 검사, 린트, 빌드, Lighthouse 기준 검사를 돌려요.
-- **지금**: 검토 기간이에요. 법적 문서, 앱 링크, 프레스 이미지는 계속 공개돼요.
+- **그 밖에**: 프레스 키트, 변경 기록, 서비스 상태 페이지.
 
 </details>
 

@@ -48,12 +48,12 @@ def dot(c, x, y, state="live"):
 # ---------------------------------------------------------------- text
 TX = {
  "en": dict(
-   sub="Founder of JUNIXION. I design, build and ship software for every day.",
-   status=[("live", "nalbom", "out now"), ("idle", "junixion.com", "in review"), ("idle", "ssrn", "working paper")],
+   sub="Useful software, built to last. Founder of JUNIXION, building in public from Seoul.",
+   status=[("live", "nalbom", "out now"), ("live", "junixion.com", "5 languages"), ("idle", "ssrn", "working paper")],
    est="est. 2026",
    now=[("PRODUCT", "Nalbom", "날봄", "A calendar for seeing your days.", "D-days, calendar, notes and work tools on your home screen.", "live", "out since nov 22, 2026", "ios · ipados · macos · android"),
-        ("WEBSITE", "junixion.com", "", "Software for every day, built and backed to last.", "Company story, the Nalbom page, policies in three languages.", "idle", "in review", "next.js 16 · ko · en · ja")],
-   kpi=[("150+", "countries' holidays"), ("4", "platforms"), ("5", "languages"), ("E2E", "encrypted sharing"), ("745", "nalbom commits")],
+        ("WEBSITE", "junixion.com", "", "Software for every day, built and backed to last.", "Company story, the Nalbom page and help, in five languages.", "live", "live since nov 13, 2026", "next.js 16 · ko · en · ja · es · zh")],
+   kpi=[("150+", "countries' holidays"), ("4", "platforms"), ("5", "languages"), ("E2E", "encrypted sharing"), ("1,250+", "nalbom commits")],
    features=[("cal", "Calendar", ["Year, month, week and day views", "Holidays for 150+ countries", "Lunar dates, per-country rules", "Google and iCloud calendars"]),
              ("dday", "D-days & notes", ["D-days, count-ups, anniversaries", "Trip D-days and share cards", "Notes with photos, voice, links", "Locked notes with Face ID"]),
              ("work", "Work tools", ["Annual leave, Korean labor law", "Clock-in and the 52-hour week", "Shift-work roster calendar", "Work log to weekly report"]),
@@ -80,12 +80,12 @@ TX = {
            ("dev", "DEV", ["linkedin", "gitlab", "huggingface"])],
  ),
  "ko": dict(
-   sub="주닉션 대표. 매일 쓰는 소프트웨어를 직접 설계하고 만들고 출시합니다.",
-   status=[("live", "nalbom", "출시됨"), ("idle", "junixion.com", "검토 중"), ("idle", "ssrn", "워킹 페이퍼")],
+   sub="오래 쓸 수 있는 쓸모 있는 소프트웨어. 서울에서 주닉션을 만들며 과정을 공개합니다.",
+   status=[("live", "nalbom", "출시됨"), ("live", "junixion.com", "5개 언어"), ("idle", "ssrn", "워킹 페이퍼")],
    est="since 2026",
    now=[("PRODUCT", "날봄", "Nalbom", "날을 보는 달력, 날봄", "D-day·캘린더·메모·일 도구를 홈 화면과 잠금화면에.", "live", "2026.11.22 출시", "ios · ipados · macos · android"),
-        ("WEBSITE", "junixion.com", "", "매일 손이 가는 소프트웨어를, 끝까지 책임지고 만듭니다.", "회사 이야기, 날봄 소개, 3개 언어 방침·약관.", "idle", "검토 중", "next.js 16 · ko · en · ja")],
-   kpi=[("150+", "공휴일 나라"), ("4", "기기"), ("5", "언어"), ("E2E", "암호화 공유"), ("745", "날봄 커밋")],
+        ("WEBSITE", "junixion.com", "", "매일 손이 가는 소프트웨어를, 끝까지 책임지고 만듭니다.", "회사 이야기, 날봄 소개와 도움말을 5개 언어로.", "live", "2026.11.13 공개", "next.js 16 · ko · en · ja · es · zh")],
+   kpi=[("150+", "공휴일 나라"), ("4", "기기"), ("5", "언어"), ("E2E", "암호화 공유"), ("1,250+", "날봄 커밋")],
    features=[("cal", "달력", ["연·월·주·일 보기", "150개 넘는 나라 공휴일", "나라별 기준 음력", "구글·iCloud 캘린더 연동"]),
              ("dday", "D-day·메모", ["D-day·카운트업·기념일", "여행 D-day와 공유 카드", "사진·음성·링크 메모", "Face ID 메모 잠금"]),
              ("work", "일 도구", ["근로기준법 연차 계산", "출퇴근 기록·주 52시간", "교대근무 근무표 달력", "업무 일지로 주간 보고"]),
@@ -215,15 +215,15 @@ ICONS2 = {
 }
 
 WEB = {
- "en": [("globe", "Three languages", ["Korean, English, Japanese", "Japanese line-breaking and fonts"]),
+ "en": [("globe", "Five languages", ["Korean, English, Japanese,", "Spanish, Traditional Chinese"]),
         ("phone", "Nalbom pages", ["Real app screenshots, light and dark", "Pricing table and FAQ"]),
-        ("doc", "Legal pages match the app", ["Privacy policy and terms in 3 languages", "Updated with each app build"]),
+        ("doc", "Legal pages match the app", ["Privacy policy, terms and help", "Updated with each app build"]),
         ("lock", "Private invite links", ["Secret key stays in the browser", "No analytics, no forms, not indexed"]),
         ("leaf", "Small and quiet", ["No database of its own", "No visit analytics"]),
         ("check", "Checked on every change", ["Typecheck, lint, build", "Lighthouse quality gate in CI"])],
- "ko": [("globe", "3개 언어", ["한국어·영어·일본어", "일본어 줄바꿈과 글꼴 따로 맞춤"]),
+ "ko": [("globe", "5개 언어", ["한국어·영어·일본어", "스페인어·중국어 번체"]),
         ("phone", "날봄 소개", ["실제 앱 화면, 라이트·다크", "요금표와 자주 묻는 질문"]),
-        ("doc", "앱에 맞춘 법적 문서", ["방침·약관을 3개 언어로", "앱 빌드마다 함께 고침"]),
+        ("doc", "앱에 맞춘 법적 문서", ["방침·약관·도움말", "앱 빌드마다 함께 고침"]),
         ("lock", "비밀 초대 링크", ["비밀 열쇠는 브라우저 안에만", "분석·입력 폼 없음, 검색 제외"]),
         ("leaf", "작고 조용하게", ["자체 DB 없음", "방문 통계 없음"]),
         ("check", "바꿀 때마다 검사", ["타입 검사·린트·빌드", "CI에서 Lighthouse 기준 검사"])],
@@ -458,7 +458,7 @@ LEAD = {
                   body=["Nalbom puts the dates you care about, your calendar, daily notes and everyday work tools into one app,",
                         "and shows them on the home screen and lock screen. iPhone, iPad, Mac (Apple silicon) and Android."],
                   label="BUILT WITH",
-                  chips=["React Native 0.81", "Expo SDK 54", "TypeScript", "SQLite", "Swift", "Kotlin", "CloudKit", "Supabase", "RevenueCat", "Sentry"]),
+                  chips=["React Native 0.81", "Expo SDK 54", "TypeScript", "SQLite", "Swift", "Kotlin", "CloudKit", "Supabase", "RevenueCat"]),
    "web": dict(q1="", q2="",
                body=["The company website, built and run by me.", "Private repository, mirrored on GitHub and GitLab."],
                label="BUILT WITH", chips=["Next.js 16", "React 19", "Tailwind v4", "Vercel", "GitLab CI"]),
@@ -469,7 +469,7 @@ LEAD = {
                   body=["날봄은 챙겨야 할 날, 캘린더, 하루 메모, 직장인 도구를 한 앱에 담고 홈 화면과 잠금화면에 보여 줍니다.",
                         "아이폰, 아이패드, 맥(Apple 실리콘), 안드로이드에서 쓸 수 있어요."],
                   label="BUILT WITH",
-                  chips=["React Native 0.81", "Expo SDK 54", "TypeScript", "SQLite", "Swift", "Kotlin", "CloudKit", "Supabase", "RevenueCat", "Sentry"]),
+                  chips=["React Native 0.81", "Expo SDK 54", "TypeScript", "SQLite", "Swift", "Kotlin", "CloudKit", "Supabase", "RevenueCat"]),
    "web": dict(q1="", q2="",
                body=["회사 웹사이트입니다. 직접 만들고 운영해요.", "비공개 저장소이고 GitHub와 GitLab에 함께 올려요."],
                label="BUILT WITH", chips=["Next.js 16", "React 19", "Tailwind v4", "Vercel", "GitLab CI"]),
@@ -956,14 +956,14 @@ C["en"] = dict(
     links='<sub><a href="https://junixion.com">junixion.com</a> · <a href="mailto:contact@junixion.com">contact@junixion.com</a> · <a href="https://papers.ssrn.com/abstract=6656258">SSRN paper</a></sub>',
     now_alt="Nalbom, out since November 22, 2026 on the App Store (174 countries) and Google Play (178 countries), and junixion.com, the company website",
     roadmap_alt="Nalbom roadmap: TestFlight beta, launch on November 22, 2026, version 1.0.4 with Traditional Chinese on December 5, regular updates next, app number two in 2027",
-    kpi_alt="Holidays for 150+ countries, 4 platforms, 5 languages, end-to-end encrypted sharing, 745 Nalbom commits",
+    kpi_alt="Holidays for 150+ countries, 4 platforms, 5 languages, end-to-end encrypted sharing, 1,250+ Nalbom commits",
     quote="> **날마다 봄, 나를 돌아봄. 거꾸로 읽으면 봄날.**  \n> *Seeing your days, looking back on yourself. Read backwards: bomnal, spring days.*",
     nalbom_intro="Nalbom puts the dates you care about, your calendar, daily notes and everyday work tools into one app, and shows them on the home screen and lock screen. It runs on iPhone, iPad, Mac (Apple silicon) and Android.",
     features_alt="Nalbom features: calendar, D-days and notes, work tools, widgets and live activities, shared spaces, themes",
     built_summary="How it is built",
-    web_more="Website details", research_more="Full results", certs_alt="", web_alt="junixion.com: three languages, Nalbom pages, legal pages that match the app, private invite links, small and quiet, checked on every change", research_alt="Working paper: Survival Analysis of Corporate Delisting Risk in the Korean Stock Market. C-index 0.738, 365 firms, 158 delisting events, 276 months", stack_alt="Stack: apps, web and backend, ML and statistics", about_alt="Yonsei University, Economics and Information Statistics, expected February 2027. Founder of JUNIXION. Open to app feedback, research, roles and graduate study",
+    web_more="Website details", research_more="Full results", certs_alt="", web_alt="junixion.com: five languages, Nalbom pages, legal pages that match the app, private invite links, small and quiet, checked on every change", research_alt="Working paper: Survival Analysis of Corporate Delisting Risk in the Korean Stock Market. C-index 0.738, 365 firms, 158 delisting events, 276 months", stack_alt="Stack: apps, web and backend, ML and statistics", about_alt="Yonsei University, Economics and Information Statistics, expected February 2027. Founder of JUNIXION. Open to app feedback, research, roles and graduate study",
     built=None,  # taken from the current README
-    nalbom_tech="React Native 0.81 · Expo SDK 54 · TypeScript · SQLite · Swift · Kotlin · CloudKit · Supabase · RevenueCat · Sentry",
+    nalbom_tech="React Native 0.81 · Expo SDK 54 · TypeScript · SQLite · Swift · Kotlin · CloudKit · Supabase · RevenueCat",
     web_intro="The company website, built and run by me. Private repository, mirrored on GitHub and GitLab.",
     web_list=None,
     web_tech="Next.js 16 · React 19 · Tailwind v4 · Vercel · GitLab CI",
@@ -995,12 +995,12 @@ C["ko"] = dict(
     links='<sub><a href="https://junixion.com">junixion.com</a> · <a href="mailto:contact@junixion.com">contact@junixion.com</a> · <a href="https://papers.ssrn.com/abstract=6656258">SSRN 논문</a></sub>',
     now_alt="2026년 11월 22일 App Store(174개 나라)·Google Play(178개 나라)에 나온 날봄과 회사 웹사이트 junixion.com",
     roadmap_alt="날봄 출시 길: TestFlight 베타, 2026년 11월 22일 출시, 12월 5일 1.0.4 중국어 번체 추가, 다음은 정기 업데이트, 2027년 두 번째 앱",
-    kpi_alt="공휴일 150개 넘는 나라, 기기 4종, 언어 5개, 종단간 암호화 공유, 날봄 커밋 745개",
+    kpi_alt="공휴일 150개 넘는 나라, 기기 4종, 언어 5개, 종단간 암호화 공유, 날봄 커밋 1,250개 넘게",
     quote="> **날마다 봄, 나를 돌아봄. 거꾸로 읽으면 봄날.**  \n> 챙겨야 할 날을 날마다 보고, 하루 한 줄로 나를 돌아보는 달력이에요.",
     nalbom_intro="날봄은 챙겨야 할 날, 캘린더, 하루 메모, 직장인 도구를 한 앱에 담고 홈 화면과 잠금화면에 보여 줍니다. 아이폰, 아이패드, 맥(Apple 실리콘), 안드로이드에서 쓸 수 있어요.",
     features_alt="날봄 기능: 달력, D-day와 메모, 일 도구, 위젯과 실시간 현황, 함께 공간, 꾸미기",
     built_summary="어떻게 만들었나",
-    web_more="웹사이트 자세히", research_more="전체 결과", web_alt="junixion.com: 3개 언어, 날봄 소개, 앱에 맞춘 법적 문서, 비밀 초대 링크, 작고 조용하게, 바꿀 때마다 검사", research_alt="워킹 페이퍼: 한국 주식시장 상장폐지 위험의 생존분석. C-index 0.738, 기업 365개, 상장폐지 158건, 276개월", stack_alt="기술: 앱, 웹·서버, ML·통계", about_alt="연세대학교 경제학 × 정보통계학, 2027년 2월 졸업 예정. 주닉션 대표. 앱 의견, 연구, 직무, 대학원 이야기 환영",
+    web_more="웹사이트 자세히", research_more="전체 결과", web_alt="junixion.com: 5개 언어, 날봄 소개, 앱에 맞춘 법적 문서, 비밀 초대 링크, 작고 조용하게, 바꿀 때마다 검사", research_alt="워킹 페이퍼: 한국 주식시장 상장폐지 위험의 생존분석. C-index 0.738, 기업 365개, 상장폐지 158건, 276개월", stack_alt="기술: 앱, 웹·서버, ML·통계", about_alt="연세대학교 경제학 × 정보통계학, 2027년 2월 졸업 예정. 주닉션 대표. 앱 의견, 연구, 직무, 대학원 이야기 환영",
     built="""| 영역 | 한 일 |
 |---|---|
 | **기본은 기기 안** | 모든 기록은 휴대폰 안 SQLite에 저장해요(데이터 구조 변경 54번). 기본 기능은 계정 없이 다 돼요. 광고·분석 도구·AI 호출이 없어요. |
@@ -1010,7 +1010,7 @@ C["ko"] = dict(
 | **네이티브 코드** | Swift·Kotlin으로 만든 모듈과 확장 10개: 위젯, 공유 확장, 실시간 현황, 안드로이드 실시간 알림, CloudKit 동기화, OS 암호화, 장소 찾기, 근무표 사진 읽기. |
 | **품질** | 빌드마다 테스트 스크립트 70개와 타입 검사를 돌려요. 시뮬레이터에서 출시용(Release) 빌드로 한 번 더 확인하고, 올리기 전에 아카이브를 열어 점검해요. 충돌 보고(Sentry)는 사용자가 켤 때만, 개인 정보 칸은 지워서 받아요. |
 | **출시** | iOS와 안드로이드를 같은 빌드 번호로 함께 내요. TestFlight·Google Play 출시 노트는 한국어·영어·일본어로 써요. |""",
-    nalbom_tech="React Native 0.81 · Expo SDK 54 · TypeScript · SQLite · Swift · Kotlin · CloudKit · Supabase · RevenueCat · Sentry",
+    nalbom_tech="React Native 0.81 · Expo SDK 54 · TypeScript · SQLite · Swift · Kotlin · CloudKit · Supabase · RevenueCat",
     web_intro="회사 웹사이트입니다. 직접 만들고 운영해요. 비공개 저장소이고 GitHub와 GitLab에 함께 올려요.",
     web_list="""- **3개 언어**: 한국어·영어·일본어. 머리글에서 언어를 바꾸고, 일본어는 줄바꿈과 글꼴을 따로 맞췄어요.
 - **날봄 소개**: 기능 소개, 실제 앱 화면(라이트·다크, 3개 언어), 요금표, 자주 묻는 질문.
@@ -1116,6 +1116,83 @@ C["en"]['research'] = '**Survival Analysis of Corporate Delisting Risk in the Ko
 C["en"]['projects_more'] = '**[Survival Analysis — KRX](https://github.com/jjuunnii98/survival-analysis-finance)**  \nCode for the SSRN paper above. 365 KRX firms, 2000–2023, 43.3% event rate. Kaplan-Meier, Cox PH (C-index 0.738) and AFT models with a heteroscedastic extension. Reproduces every table and figure in the paper.  \n<sub>Python · lifelines · pandas</sub>\n\n**JunixionLM** *(private · personal research)*  \nA decoder-only Transformer written from scratch in PyTorch, with no pre-trained weights: RMSNorm, RoPE, Grouped Query Attention, KV cache and a SwiGLU FFN. Three sizes (about 14M, 162M and 489M). The 162M model was trained on 817M tokens (wikitext-103 and Korean/English Wikipedia) to step 50,000, avg loss 1.6946, on Kaggle T4 ×2.  \n<sub>PyTorch · Python · Hugging Face</sub>\n\n**[Crypto Drawdown Survival Demo](https://github.com/jjuunnii98/crypto-risk-scoring-demo)** <sub>[live api ↗](https://crypto-risk-scoring-demo.onrender.com/docs)</sub>  \nA Cox PH model for 24-hour drawdowns (> 3%) on live Binance data, C-index 0.862. 16 features (RSI, Bollinger, MACD, VWAP gap, ATR, Garman-Klass, Sortino, rolling MDD, funding-rate z-score). 40 passing tests.  \n<sub>Python · FastAPI · lifelines</sub>\n\n**[End-to-End ML Analytics System](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)** <sub>[live api ↗](https://ml-churn-api-2z9m.onrender.com/docs)</sub>  \nTelco churn prediction as a production ML system. Random Forest (ROC-AUC 0.83) with data validation, feature engineering, artifact-based inference and a Dockerized FastAPI.  \n<sub>Python · scikit-learn · Docker</sub>\n\n**[Graduate ML Portfolio](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>  \nBreast cancer survival analysis on METABRIC (1,353 patients). Penalized Cox PH, validation C-index 0.638, deployed as a FastAPI service.  \n<sub>Python · lifelines · FastAPI</sub>\n\n**[SQL Analytics Portfolio](https://github.com/jjuunnii98/sql-analytics-portfolio)**  \nPostgreSQL 16 on 9 assets × 5 years (13,489 rows): 18 analyses in pure SQL, from window functions to Sharpe ratio, max drawdown, RSI and VWAP. yfinance → CSV → PostgreSQL → Makefile → Python tests.  \n<sub>PostgreSQL · SQL</sub>\n\n**[Python Analysis Lab](https://github.com/jjuunnii98/python-analysis-lab)**  \nThree domains, each in four notebooks (EDA → features → model → insights): retail segmentation and churn, time-series indicators and backtests, and healthcare risk classification with XGBoost and SHAP.  \n<sub>Python · Jupyter</sub>\n\n**[Python Snake Game](https://github.com/jjuunnii98/python-snake-game)**  \nPygame snake with three difficulty modes, speed that grows with the score, saved high scores and a PyInstaller build.  \n<sub>Python · Pygame</sub>'
 C["en"]['certs'] = '<details>\n<summary><kbd>Certifications</kbd></summary>\n\n<br>\n\n**Completed**\n- ADsP · SQLD · CDS 빅데이터 전문가 과정\n- 2024 제주 스마트관광 빅데이터 해커톤 우수상 — Team Leader\n\n**In progress**\n- 투자자산운용사 (Investment Asset Manager)\n- 빅데이터분석기사 (Big Data Analytics Engineer) · 정보처리기사 (Engineer Information Processing)\n\n**Planned**\n- 리눅스마스터 1급 (Linux Master Level 1) · 정보보안기사 (Engineer Information Security)\n- 금융투자분석사 (Financial Investment Analyst)\n\n</details>'
 
+# ---- 2026-12 refresh: facts after launch (Nalbom 1.0.4 on both stores, site live in five languages)
+
+NALBOM_URL = {"en": "https://www.junixion.com/nalbom/en", "ko": "https://www.junixion.com/nalbom"}
+
+C["en"]['built'] = """| Area | What I did |
+|---|---|
+| **On-device first** | Records are stored in SQLite on the device (64 schema migrations). Every basic feature works without an account. No ads, no analytics, no AI calls. |
+| **Server only where needed** | A small Supabase project (Seoul) for remote holiday tables, shared spaces and D-day web links: Row Level Security, anonymous sign-in, Edge Functions, abuse limits, 7-day soft delete. |
+| **Encryption** | Shared records and photos are encrypted on the device with the OS's own AES-GCM before upload, so the server only stores ciphertext. Space keys rotate through an epoch key ring. |
+| **Sync and backup** | iCloud sync through a native Swift module on `CKSyncEngine` in the user's private CloudKit database. Optional Google Drive backup. Photos and voice notes sync on Wi-Fi only. |
+| **Native code** | 9 native modules in Swift and Kotlin, plus widget and share extensions: Live Activities, Android live notifications, CloudKit sync, Drive backup, OS crypto, place search, roster photo reading. |
+| **Quality** | 116 test scripts plus typecheck before every build. Each build is checked as a Release build on a simulator, then the archive is inspected before upload. Crash reports are opt-in, with personal fields scrubbed. |
+| **Release** | iOS and Android ship in step, with the same build number on the App Store and Google Play. |"""
+
+C["ko"]['built'] = """| 영역 | 한 일 |
+|---|---|
+| **기본은 기기 안** | 기록은 기기 안 SQLite에 저장해요(데이터 구조 변경 64번). 기본 기능은 계정 없이 다 돼요. 광고·분석 도구·AI 호출이 없어요. |
+| **서버는 꼭 필요한 곳만** | 서울 리전의 작은 Supabase 프로젝트를 공휴일 표 업데이트, 함께 공간, D-day 웹 링크에만 써요. 행 단위 보안(RLS), 익명 로그인, Edge Function, 남용 제한, 7일 뒤 지우기. |
+| **암호화** | 함께 보는 기록과 사진은 올리기 전에 기기에서 OS 기본 AES-GCM으로 암호화해요. 서버에는 암호문만 남아요. 공간 열쇠는 세대별 열쇠 묶음으로 교체해요. |
+| **동기화·백업** | 사용자 본인 CloudKit 개인 DB에서 `CKSyncEngine`으로 맞추는 Swift 모듈, 원하면 구글 드라이브 백업. 사진·음성 메모는 Wi-Fi에서만 맞춰요. |
+| **네이티브 코드** | Swift·Kotlin 네이티브 모듈 9개와 위젯·공유 확장: 실시간 현황, 안드로이드 실시간 알림, CloudKit 동기화, 드라이브 백업, OS 암호화, 장소 찾기, 근무표 사진 읽기. |
+| **품질** | 빌드마다 테스트 스크립트 116개와 타입 검사를 돌려요. 시뮬레이터에서 출시용(Release) 빌드로 한 번 더 확인하고, 올리기 전에 아카이브를 열어 점검해요. 충돌 보고는 사용자가 켤 때만, 개인 정보 칸은 지워서 받아요. |
+| **출시** | iOS와 안드로이드를 같은 빌드 번호로 App Store와 Google Play에 함께 내요. |"""
+
+C["en"]['web_list'] = """- **Five languages**: Korean, English, Japanese, Spanish and Traditional Chinese, with a language menu in the header.
+- **Nalbom pages**: introduction, real app screenshots, pricing table, help and FAQ.
+- **Legal pages written to match the app**: Nalbom's privacy policy and terms, updated with each app build. Facts that are unfavorable to users are shown in bold blue, one sentence per line.
+- **Invite and D-day links** for Nalbom: the secret key after `#` is only used inside the browser. No analytics, no forms, no referrer, not indexed.
+- **Small and quiet**: no database of its own, no visit analytics (Speed Insights only), light and dark modes.
+- **Checked on every change**: GitLab CI runs typecheck, lint, build and a Lighthouse gate.
+- **Also**: press kit, changelog and a status page."""
+
+C["ko"]['web_list'] = """- **5개 언어**: 한국어·영어·일본어·스페인어·중국어 번체. 머리글에서 언어를 바꿔요.
+- **날봄 소개**: 기능 소개, 실제 앱 화면, 요금표, 도움말과 자주 묻는 질문.
+- **앱에 맞춘 법적 문서**: 날봄 개인정보처리방침과 이용약관을 앱 빌드마다 함께 고쳐요. 사용자에게 불리한 내용은 파란 굵은 글씨로, 문장마다 줄을 바꿔요.
+- **초대·D-day 링크**: `#` 뒤 비밀 열쇠는 브라우저 안에서만 써요. 분석 도구·입력 폼·리퍼러 없음, 검색 제외.
+- **작고 조용하게**: 자체 DB 없음, 방문 통계 없음(속도 측정만), 라이트·다크 모드.
+- **바꿀 때마다 검사**: GitLab CI가 타입 검사, 린트, 빌드, Lighthouse 기준 검사를 돌려요.
+- **그 밖에**: 프레스 키트, 변경 기록, 서비스 상태 페이지."""
+
+CTA = {
+ "en": dict(title="Nalbom is out now", sub="iPhone · iPad · Mac · Android  ·  free, plus a one-time lifetime pass", btn="Get Nalbom",
+            alt="Get Nalbom: iPhone, iPad, Mac and Android. Free, plus a one-time lifetime pass",
+            shots="Nalbom on iPhone: add an event in one line, widgets on the home screen, the year of holidays on one page, D-days shared with end-to-end encryption"),
+ "ko": dict(title="날봄, 지금 받을 수 있어요", sub="아이폰 · 아이패드 · 맥 · 안드로이드  ·  무료, 평생 이용권은 한 번 결제", btn="날봄 받기",
+            alt="날봄 받기: 아이폰, 아이패드, 맥, 안드로이드. 무료, 평생 이용권은 한 번 결제",
+            shots="아이폰의 날봄: 한 줄로 일정 넣기, 홈 화면 위젯, 한 해 공휴일 한눈에, 종단간 암호화로 함께 보는 D-day"),
+}
+
+def _btn(c, x, y, w, h, label, size):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="url(#accg)"/>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h/2}" rx="{h/4}" fill="#FFFFFF" fill-opacity="0.10"/>'
+            f'<text x="{x+w/2-9}" y="{y+h/2+size*0.36:.1f}" text-anchor="middle" font-size="{size}" font-weight="650" fill="#FFFFFF">{esc(label)}</text>'
+            f'<path d="M{x+w-34} {y+h/2+5} l9 -9 M{x+w-32} {y+h/2-4} h7 v7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+
+def cta(L, m):
+    c, t = T[m], CTA[L]
+    W, H = 1280, 112
+    b = box(c, 0, 0, W, H)
+    b += dot(c, 40, 46, "live")
+    b += f'<text x="58" y="52" font-size="23" font-weight="650" letter-spacing="-0.4" fill="{c["ink"]}">{esc(t["title"])}</text>'
+    fam = MONO if L == "en" else SANS
+    b += f'<text x="40" y="80" font-family="{fam}" font-size="{14.5 if L == "en" else 15.5}" fill="{c["faint"]}">{esc(t["sub"])}</text>'
+    b += _btn(c, W - 40 - 236, 30, 236, 52, t["btn"], 19)
+    write("cta", L, m, b, W, H)
+    W, H = 640, 236
+    b = box(c, 0, 0, W, H)
+    b += dot(c, 34, 46, "live")
+    b += f'<text x="52" y="54" font-size="30" font-weight="650" letter-spacing="-0.5" fill="{c["ink"]}">{esc(t["title"])}</text>'
+    lines = t["sub"].split("  ·  ")
+    b += mtext(34, 92, lines, 19, c["faint"], 28, mono=(L == "en"))
+    b += _btn(c, 34, 150, W - 68, 60, t["btn"], 23)
+    write("cta-m", L, m, b, W, H)
+
+def showcase(lang):
+    return (f'<a href="{NALBOM_URL[lang]}"><img src="./assets/showcase-{lang}.webp" width="100%" alt="{CTA[lang]["shots"]}" /></a>')
+
 def build(lang):
     c = C[lang]
     S = lambda key, alt: pic(f"section-{key}", alt, lang)
@@ -1144,6 +1221,10 @@ def build(lang):
 <br>
 
 {S('nalbom', '02 Nalbom')}
+
+{showcase(lang)}
+
+{pic('cta', CTA[lang]['alt'], lang, link=NALBOM_URL[lang])}
 
 {pic('lead-nalbom', c['nalbom_intro'], lang)}
 
@@ -1238,7 +1319,7 @@ def build_assets():
             for p in TX[L]["projects"]:
                 project(L, m, *p)
             grid(L, m, "web", WEB[L]); research(L, m); stack(L, m); about(L, m)
-            lead(L, m, "nalbom"); lead(L, m, "web")
+            lead(L, m, "nalbom"); lead(L, m, "web"); cta(L, m)
     build_mobile()
 
 

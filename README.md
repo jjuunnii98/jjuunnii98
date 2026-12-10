@@ -20,11 +20,15 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/roadmap-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/roadmap-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg" /><img src="./assets/roadmap-light.svg" width="100%" alt="Nalbom roadmap: TestFlight beta, launch on November 22, 2026, version 1.0.4 with Traditional Chinese on December 5, regular updates next, app number two in 2027" /></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg" /><img src="./assets/kpi-light.svg" width="100%" alt="Holidays for 150+ countries, 4 platforms, 5 languages, end-to-end encrypted sharing, 745 Nalbom commits" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg" /><img src="./assets/kpi-light.svg" width="100%" alt="Holidays for 150+ countries, 4 platforms, 5 languages, end-to-end encrypted sharing, 1,250+ Nalbom commits" /></picture>
 
 <br>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-nalbom-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-nalbom-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-nalbom-dark.svg" /><img src="./assets/section-nalbom-light.svg" width="100%" alt="02 Nalbom" /></picture>
+
+<a href="https://www.junixion.com/nalbom/en"><img src="./assets/showcase-en.webp" width="100%" alt="Nalbom on iPhone: add an event in one line, widgets on the home screen, the year of holidays on one page, D-days shared with end-to-end encryption" /></a>
+
+<a href="https://www.junixion.com/nalbom/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/cta-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/cta-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg" /><img src="./assets/cta-light.svg" width="100%" alt="Get Nalbom: iPhone, iPad, Mac and Android. Free, plus a one-time lifetime pass" /></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-nalbom-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-dark.svg" /><img src="./assets/lead-nalbom-light.svg" width="100%" alt="Nalbom puts the dates you care about, your calendar, daily notes and everyday work tools into one app, and shows them on the home screen and lock screen. It runs on iPhone, iPad, Mac (Apple silicon) and Android." /></picture>
 
@@ -37,13 +41,13 @@
 
 | Area | What I did |
 |---|---|
-| **On-device first** | All records live in SQLite on the phone (54 schema migrations). No account is needed for any basic feature. No ads, no analytics, no AI calls. |
-| **Server only where needed** | A small Supabase project (Seoul) for remote holiday tables, shared spaces and D-day web links: Row Level Security, anonymous sign-in, 4 Edge Functions, abuse limits, 7-day soft delete. |
+| **On-device first** | Records are stored in SQLite on the device (64 schema migrations). Every basic feature works without an account. No ads, no analytics, no AI calls. |
+| **Server only where needed** | A small Supabase project (Seoul) for remote holiday tables, shared spaces and D-day web links: Row Level Security, anonymous sign-in, Edge Functions, abuse limits, 7-day soft delete. |
 | **Encryption** | Shared records and photos are encrypted on the device with the OS's own AES-GCM before upload, so the server only stores ciphertext. Space keys rotate through an epoch key ring. |
-| **iCloud sync** | Native Swift module on `CKSyncEngine` in the user's private CloudKit database. Photos and voice notes sync on Wi-Fi only. |
-| **Native code** | 10 native modules and extensions in Swift and Kotlin: widgets, share extension, Live Activities, Android live notifications, CloudKit sync, OS crypto, place search, roster photo reading. |
-| **Quality** | 70 test scripts plus typecheck before every build. Each build is checked as a Release build on a simulator, then the archive is inspected before upload. Opt-in crash reports (Sentry) with personal fields scrubbed. |
-| **Release** | iOS and Android ship in step: the same build number on TestFlight and Google Play, with release notes in Korean, English and Japanese. |
+| **Sync and backup** | iCloud sync through a native Swift module on `CKSyncEngine` in the user's private CloudKit database. Optional Google Drive backup. Photos and voice notes sync on Wi-Fi only. |
+| **Native code** | 9 native modules in Swift and Kotlin, plus widget and share extensions: Live Activities, Android live notifications, CloudKit sync, Drive backup, OS crypto, place search, roster photo reading. |
+| **Quality** | 116 test scripts plus typecheck before every build. Each build is checked as a Release build on a simulator, then the archive is inspected before upload. Crash reports are opt-in, with personal fields scrubbed. |
+| **Release** | iOS and Android ship in step, with the same build number on the App Store and Google Play. |
 
 </details>
 
@@ -53,20 +57,20 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-web-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-web-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-web-dark.svg" /><img src="./assets/lead-web-light.svg" width="100%" alt="The company website, built and run by me. Private repository, mirrored on GitHub and GitLab." /></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/web-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/web-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/web-dark.svg" /><img src="./assets/web-light.svg" width="100%" alt="junixion.com: three languages, Nalbom pages, legal pages that match the app, private invite links, small and quiet, checked on every change" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/web-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/web-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/web-dark.svg" /><img src="./assets/web-light.svg" width="100%" alt="junixion.com: five languages, Nalbom pages, legal pages that match the app, private invite links, small and quiet, checked on every change" /></picture>
 
 <details>
 <summary><kbd>Website details</kbd></summary>
 
 <br>
 
-- **Three languages**: Korean, English and Japanese, with a language menu in the header and Japanese line-breaking and fonts.
-- **Nalbom pages**: introduction, real app screenshots (light and dark, three languages), pricing table and FAQ.
-- **Legal pages written to match the app**: Nalbom's privacy policy and terms in three languages, updated with each app build. Facts that are unfavorable to users are shown in bold blue, one sentence per line.
+- **Five languages**: Korean, English, Japanese, Spanish and Traditional Chinese, with a language menu in the header.
+- **Nalbom pages**: introduction, real app screenshots, pricing table, help and FAQ.
+- **Legal pages written to match the app**: Nalbom's privacy policy and terms, updated with each app build. Facts that are unfavorable to users are shown in bold blue, one sentence per line.
 - **Invite and D-day links** for Nalbom: the secret key after `#` is only used inside the browser. No analytics, no forms, no referrer, not indexed.
 - **Small and quiet**: no database of its own, no visit analytics (Speed Insights only), light and dark modes.
 - **Checked on every change**: GitLab CI runs typecheck, lint, build and a Lighthouse gate.
-- **Now**: in a review period. The legal pages, app links and press images stay public.
+- **Also**: press kit, changelog and a status page.
 
 </details>
 
