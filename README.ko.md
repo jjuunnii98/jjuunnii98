@@ -16,11 +16,11 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-now-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-now-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-now-ko-dark.svg" /><img src="./assets/section-now-ko-light.svg" width="100%" alt="01 Now" /></picture>
 
-<a href="https://junixion.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/now-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/now-ko-dark.svg" /><img src="./assets/now-ko-light.svg" width="100%" alt="2026년 11월 출시 예정인 날봄과 회사 웹사이트 junixion.com" /></picture></a>
+<a href="https://junixion.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/now-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/now-ko-dark.svg" /><img src="./assets/now-ko-light.svg" width="100%" alt="2026년 11월 22일 App Store(174개 나라)·Google Play(178개 나라)에 나온 날봄과 회사 웹사이트 junixion.com" /></picture></a>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/roadmap-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/roadmap-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-ko-dark.svg" /><img src="./assets/roadmap-ko-light.svg" width="100%" alt="날봄 출시 길: TestFlight 베타, Google Play 테스트, 2026년 11월 출시, 정기 업데이트, 2027년 두 번째 앱" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/roadmap-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/roadmap-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-ko-dark.svg" /><img src="./assets/roadmap-ko-light.svg" width="100%" alt="날봄 출시 길: TestFlight 베타, 2026년 11월 22일 출시, 12월 5일 1.0.4 중국어 번체 추가, 다음은 정기 업데이트, 2027년 두 번째 앱" /></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-ko-dark.svg" /><img src="./assets/kpi-ko-light.svg" width="100%" alt="공휴일 151개 나라, 기기 4종, 언어 3개, 종단간 암호화 공유, 날봄 커밋 745개" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/kpi-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/kpi-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-ko-dark.svg" /><img src="./assets/kpi-ko-light.svg" width="100%" alt="공휴일 150개 넘는 나라, 기기 4종, 언어 5개, 종단간 암호화 공유, 날봄 커밋 745개" /></picture>
 
 <br>
 
