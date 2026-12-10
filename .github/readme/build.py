@@ -62,7 +62,7 @@ TX = {
              ("look", "Look & feel", ["13 themes, 19 accent colors", "Matching app icons on iOS", "5 languages, incl. Spanish, Chinese", "Free, plus a one-time lifetime pass"])],
    roadmap_title="NALBOM ROADMAP",
    roadmap=[("done", "Oct 2026", "TestFlight beta", "50 builds so far"), ("done", "Nov 22, 2026", "Launch", "App Store · Google Play"),
-            ("done", "Dec 5, 2026", "1.0.4", "adds Chinese (Traditional)"), ("next", "Next", "Updates", "about every two weeks"),
+            ("done", "Dec 5, 2026", "1.0.4", "adds Chinese (Traditional)"), ("next", "Next", "Updates", "fixes and new features"),
             ("idle", "2027", "App #2", "in research")],
    sections=[("now", "01", "Now", "what i am working on"), ("nalbom", "02", "Nalbom", "junixion's first app"),
              ("web", "03", "junixion.com", "the company website"), ("research", "04", "Research", "survival analysis"),
@@ -70,8 +70,8 @@ TX = {
              ("about", "07", "About", "background · contact")],
    projects=[("krx", "RESEARCH CODE", "Survival Analysis — KRX", "365 KRX firms, Kaplan-Meier, Cox PH and AFT", "C-index 0.738", "repo"),
              ("lm", "MODEL · PRIVATE", "JunixionLM", "Decoder-only Transformer, written from scratch", "162M params · 817M tokens", "private"),
-             ("crypto", "LIVE API", "Crypto Drawdown Survival", "Cox PH for 24-hour drawdowns on live data", "C-index 0.862", "live"),
-             ("e2e", "LIVE API", "End-to-End ML System", "Telco churn, validation to Dockerized FastAPI", "ROC-AUC 0.83", "live"),
+             ("crypto", "API DEMO", "Crypto Drawdown Survival", "Cox PH for 24-hour drawdowns on live data", "C-index 0.862", "repo"),
+             ("e2e", "API DEMO", "End-to-End ML System", "Telco churn, validation to Dockerized FastAPI", "ROC-AUC 0.83", "repo"),
              ("grad", "LIVE API", "Graduate ML Portfolio", "Breast cancer survival on METABRIC", "C-index 0.638", "live"),
              ("sql", "SQL", "SQL Analytics Portfolio", "18 analyses in pure PostgreSQL", "9 assets × 5 years", "repo")],
    footer=("Software for every day, built and backed to last.", "junixion · seoul · contact@junixion.com"),
@@ -94,7 +94,7 @@ TX = {
              ("look", "꾸미기", ["테마 13개·강조색 19개", "iOS 앱 아이콘 맞추기", "5개 언어(스페인어·중국어 포함)", "무료 + 한 번 사는 평생 이용권"])],
    roadmap_title="NALBOM ROADMAP",
    roadmap=[("done", "2026.10", "TestFlight 베타", "지금까지 빌드 50개"), ("done", "2026.11.22", "출시", "App Store · Google Play"),
-            ("done", "2026.12.5", "1.0.4", "중국어 번체 추가"), ("next", "다음", "업데이트", "약 2주마다"),
+            ("done", "2026.12.5", "1.0.4", "중국어 번체 추가"), ("next", "다음", "업데이트", "고침과 새 기능"),
             ("idle", "2027", "두 번째 앱", "준비 중")],
    sections=[("now", "01", "지금", "하고 있는 일"), ("nalbom", "02", "날봄", "주닉션의 첫 앱"),
              ("web", "03", "junixion.com", "회사 웹사이트"), ("research", "04", "연구", "생존분석"),
@@ -102,8 +102,8 @@ TX = {
              ("about", "07", "소개", "학력 · 연락처")],
    projects=[("krx", "RESEARCH CODE", "생존분석 — KRX", "KRX 365개 기업, 카플란-마이어·Cox PH·AFT", "C-index 0.738", "repo"),
              ("lm", "MODEL · PRIVATE", "JunixionLM", "처음부터 직접 짠 디코더 Transformer", "1억 6,200만 파라미터 · 8억 1,700만 토큰", "private"),
-             ("crypto", "LIVE API", "암호화폐 하락 생존분석", "실시간 데이터로 24시간 급락 예측(Cox PH)", "C-index 0.862", "live"),
-             ("e2e", "LIVE API", "엔드투엔드 ML 시스템", "통신사 이탈 예측, 검증부터 Docker API까지", "ROC-AUC 0.83", "live"),
+             ("crypto", "API DEMO", "암호화폐 하락 생존분석", "실시간 데이터로 24시간 급락 예측(Cox PH)", "C-index 0.862", "repo"),
+             ("e2e", "API DEMO", "엔드투엔드 ML 시스템", "통신사 이탈 예측, 검증부터 Docker API까지", "ROC-AUC 0.83", "repo"),
              ("grad", "LIVE API", "대학원 ML 포트폴리오", "METABRIC 유방암 생존분석", "C-index 0.638", "live"),
              ("sql", "SQL", "SQL 분석 포트폴리오", "PostgreSQL만으로 분석 18개", "자산 9개 × 5년", "repo")],
    footer=("매일 손이 가는 소프트웨어를, 끝까지 책임지고 만듭니다.", "junixion · seoul · contact@junixion.com"),
@@ -934,8 +934,8 @@ def social_bars():
 PROJECT_LINKS = {
     "krx": "https://github.com/jjuunnii98/survival-analysis-finance",
     "lm": "https://huggingface.co/JUNIXION",
-    "crypto": "https://crypto-risk-scoring-demo.onrender.com/docs",
-    "e2e": "https://ml-churn-api-2z9m.onrender.com/docs",
+    "crypto": "https://github.com/jjuunnii98/crypto-risk-scoring-demo",
+    "e2e": "https://github.com/jjuunnii98/end-to-end-ml-analytics-system",
     "grad": "https://survival-api.onrender.com/docs",
     "sql": "https://github.com/jjuunnii98/sql-analytics-portfolio",
 }
@@ -1050,11 +1050,11 @@ Cox 비례위험 모형과 가속실패시간(AFT) 모형 — KOSPI/KOSDAQ 패�
 사전학습 가중치 없이 PyTorch로 처음부터 짠 디코더 Transformer: RMSNorm, RoPE, GQA, KV 캐시, SwiGLU. 크기 세 가지(약 1,400만·1억 6,200만·4억 8,900만). 1억 6,200만 모델을 8억 1,700만 토큰(wikitext-103, 한국어·영어 위키백과)으로 50,000 스텝까지 학습, 평균 손실 1.6946(Kaggle T4 ×2).
 <sub>PyTorch · Python · Hugging Face</sub>
 
-**[암호화폐 하락 생존분석 데모](https://github.com/jjuunnii98/crypto-risk-scoring-demo)** <sub>[live api ↗](https://crypto-risk-scoring-demo.onrender.com/docs)</sub>
+**[암호화폐 하락 생존분석 데모](https://github.com/jjuunnii98/crypto-risk-scoring-demo)**
 실시간 Binance 데이터로 24시간 안 3% 넘는 하락을 예측하는 Cox PH 모형, C-index 0.862. 특성 16개, 테스트 40개 통과.
 <sub>Python · FastAPI · lifelines</sub>
 
-**[엔드투엔드 ML 분석 시스템](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)** <sub>[live api ↗](https://ml-churn-api-2z9m.onrender.com/docs)</sub>
+**[엔드투엔드 ML 분석 시스템](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)**
 통신사 고객 이탈 예측을 실제 서비스처럼. 랜덤 포레스트(ROC-AUC 0.83), 데이터 검증부터 Docker FastAPI까지.
 <sub>Python · scikit-learn · Docker</sub>
 
@@ -1113,7 +1113,7 @@ PostgreSQL 16으로 자산 9개 × 5년(13,489행)을 분석한 18개 쿼리. �
 C["en"]['built'] = "| Area | What I did |\n|---|---|\n| **On-device first** | All records live in SQLite on the phone (54 schema migrations). No account is needed for any basic feature. No ads, no analytics, no AI calls. |\n| **Server only where needed** | A small Supabase project (Seoul) for remote holiday tables, shared spaces and D-day web links: Row Level Security, anonymous sign-in, 4 Edge Functions, abuse limits, 7-day soft delete. |\n| **Encryption** | Shared records and photos are encrypted on the device with the OS's own AES-GCM before upload, so the server only stores ciphertext. Space keys rotate through an epoch key ring. |\n| **iCloud sync** | Native Swift module on `CKSyncEngine` in the user's private CloudKit database. Photos and voice notes sync on Wi-Fi only. |\n| **Native code** | 10 native modules and extensions in Swift and Kotlin: widgets, share extension, Live Activities, Android live notifications, CloudKit sync, OS crypto, place search, roster photo reading. |\n| **Quality** | 70 test scripts plus typecheck before every build. Each build is checked as a Release build on a simulator, then the archive is inspected before upload. Opt-in crash reports (Sentry) with personal fields scrubbed. |\n| **Release** | iOS and Android ship in step: the same build number on TestFlight and Google Play, with release notes in Korean, English and Japanese. |"
 C["en"]['web_list'] = "- **Three languages**: Korean, English and Japanese, with a language menu in the header and Japanese line-breaking and fonts.\n- **Nalbom pages**: introduction, real app screenshots (light and dark, three languages), pricing table and FAQ.\n- **Legal pages written to match the app**: Nalbom's privacy policy and terms in three languages, updated with each app build. Facts that are unfavorable to users are shown in bold blue, one sentence per line.\n- **Invite and D-day links** for Nalbom: the secret key after `#` is only used inside the browser. No analytics, no forms, no referrer, not indexed.\n- **Small and quiet**: no database of its own, no visit analytics (Speed Insights only), light and dark modes.\n- **Checked on every change**: GitLab CI runs typecheck, lint, build and a Lighthouse gate.\n- **Now**: in a review period. The legal pages, app links and press images stay public."
 C["en"]['research'] = '**Survival Analysis of Corporate Delisting Risk in the Korean Stock Market**  \nCox Proportional Hazards and Accelerated Failure Time Models — KOSPI/KOSDAQ Panel Data (2000–2023)\n\n📄 [SSRN Working Paper](https://papers.ssrn.com/abstract=6656258) · Submitted April 2026\n\n> *Static scoring models (Altman Z-score, logistic regression) treat failure as a yes-or-no outcome and drop censored observations. This paper uses event-history methods instead.*\n\n- Builds a KRX survival dataset: 365 firms, 158 delisting events, a 276-month window (DART + FinanceDataReader)\n- Compares Kaplan-Meier, Cox PH and Weibull / Log-Normal / Log-Logistic AFT models\n- Adds a heteroscedastic AFT extension that captures the variance gap between market segments\n\n| Finding | Result |\n|---|---|\n| Model discrimination | **C-index = 0.738**, close to the Shumway (2001) US benchmark (C ≈ 0.74) |\n| Strongest predictor | 12-month momentum: HR = 0.496, p = 0.001 |\n| Volatility | Price volatility: HR = 1.827, p = 0.004 |\n| Best specification | Weibull AFT with ancillary scale: AIC = 1620.6, ΔAIC = 318.1 (p < 0.001) |\n| Market difference | KOSDAQ vs. KOSPI log-rank χ² = 10.57, p = 0.001 |\n\n`survival analysis` `Cox PH` `AFT` `KRX` `KOSPI` `KOSDAQ` `DART` `empirical research`\n\n**Next**: continuous-time hazard models with time-varying baselines and regime conditioning.'
-C["en"]['projects_more'] = '**[Survival Analysis — KRX](https://github.com/jjuunnii98/survival-analysis-finance)**  \nCode for the SSRN paper above. 365 KRX firms, 2000–2023, 43.3% event rate. Kaplan-Meier, Cox PH (C-index 0.738) and AFT models with a heteroscedastic extension. Reproduces every table and figure in the paper.  \n<sub>Python · lifelines · pandas</sub>\n\n**JunixionLM** *(private · personal research)*  \nA decoder-only Transformer written from scratch in PyTorch, with no pre-trained weights: RMSNorm, RoPE, Grouped Query Attention, KV cache and a SwiGLU FFN. Three sizes (about 14M, 162M and 489M). The 162M model was trained on 817M tokens (wikitext-103 and Korean/English Wikipedia) to step 50,000, avg loss 1.6946, on Kaggle T4 ×2.  \n<sub>PyTorch · Python · Hugging Face</sub>\n\n**[Crypto Drawdown Survival Demo](https://github.com/jjuunnii98/crypto-risk-scoring-demo)** <sub>[live api ↗](https://crypto-risk-scoring-demo.onrender.com/docs)</sub>  \nA Cox PH model for 24-hour drawdowns (> 3%) on live Binance data, C-index 0.862. 16 features (RSI, Bollinger, MACD, VWAP gap, ATR, Garman-Klass, Sortino, rolling MDD, funding-rate z-score). 40 passing tests.  \n<sub>Python · FastAPI · lifelines</sub>\n\n**[End-to-End ML Analytics System](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)** <sub>[live api ↗](https://ml-churn-api-2z9m.onrender.com/docs)</sub>  \nTelco churn prediction as a production ML system. Random Forest (ROC-AUC 0.83) with data validation, feature engineering, artifact-based inference and a Dockerized FastAPI.  \n<sub>Python · scikit-learn · Docker</sub>\n\n**[Graduate ML Portfolio](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>  \nBreast cancer survival analysis on METABRIC (1,353 patients). Penalized Cox PH, validation C-index 0.638, deployed as a FastAPI service.  \n<sub>Python · lifelines · FastAPI</sub>\n\n**[SQL Analytics Portfolio](https://github.com/jjuunnii98/sql-analytics-portfolio)**  \nPostgreSQL 16 on 9 assets × 5 years (13,489 rows): 18 analyses in pure SQL, from window functions to Sharpe ratio, max drawdown, RSI and VWAP. yfinance → CSV → PostgreSQL → Makefile → Python tests.  \n<sub>PostgreSQL · SQL</sub>\n\n**[Python Analysis Lab](https://github.com/jjuunnii98/python-analysis-lab)**  \nThree domains, each in four notebooks (EDA → features → model → insights): retail segmentation and churn, time-series indicators and backtests, and healthcare risk classification with XGBoost and SHAP.  \n<sub>Python · Jupyter</sub>\n\n**[Python Snake Game](https://github.com/jjuunnii98/python-snake-game)**  \nPygame snake with three difficulty modes, speed that grows with the score, saved high scores and a PyInstaller build.  \n<sub>Python · Pygame</sub>'
+C["en"]['projects_more'] = '**[Survival Analysis — KRX](https://github.com/jjuunnii98/survival-analysis-finance)**  \nCode for the SSRN paper above. 365 KRX firms, 2000–2023, 43.3% event rate. Kaplan-Meier, Cox PH (C-index 0.738) and AFT models with a heteroscedastic extension. Reproduces every table and figure in the paper.  \n<sub>Python · lifelines · pandas</sub>\n\n**JunixionLM** *(private · personal research)*  \nA decoder-only Transformer written from scratch in PyTorch, with no pre-trained weights: RMSNorm, RoPE, Grouped Query Attention, KV cache and a SwiGLU FFN. Three sizes (about 14M, 162M and 489M). The 162M model was trained on 817M tokens (wikitext-103 and Korean/English Wikipedia) to step 50,000, avg loss 1.6946, on Kaggle T4 ×2.  \n<sub>PyTorch · Python · Hugging Face</sub>\n\n**[Crypto Drawdown Survival Demo](https://github.com/jjuunnii98/crypto-risk-scoring-demo)**  \nA Cox PH model for 24-hour drawdowns (> 3%) on live Binance data, C-index 0.862. 16 features (RSI, Bollinger, MACD, VWAP gap, ATR, Garman-Klass, Sortino, rolling MDD, funding-rate z-score). 40 passing tests.  \n<sub>Python · FastAPI · lifelines</sub>\n\n**[End-to-End ML Analytics System](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)**  \nTelco churn prediction as a production ML system. Random Forest (ROC-AUC 0.83) with data validation, feature engineering, artifact-based inference and a Dockerized FastAPI.  \n<sub>Python · scikit-learn · Docker</sub>\n\n**[Graduate ML Portfolio](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>  \nBreast cancer survival analysis on METABRIC (1,353 patients). Penalized Cox PH, validation C-index 0.638, deployed as a FastAPI service.  \n<sub>Python · lifelines · FastAPI</sub>\n\n**[SQL Analytics Portfolio](https://github.com/jjuunnii98/sql-analytics-portfolio)**  \nPostgreSQL 16 on 9 assets × 5 years (13,489 rows): 18 analyses in pure SQL, from window functions to Sharpe ratio, max drawdown, RSI and VWAP. yfinance → CSV → PostgreSQL → Makefile → Python tests.  \n<sub>PostgreSQL · SQL</sub>\n\n**[Python Analysis Lab](https://github.com/jjuunnii98/python-analysis-lab)**  \nThree domains, each in four notebooks (EDA → features → model → insights): retail segmentation and churn, time-series indicators and backtests, and healthcare risk classification with XGBoost and SHAP.  \n<sub>Python · Jupyter</sub>\n\n**[Python Snake Game](https://github.com/jjuunnii98/python-snake-game)**  \nPygame snake with three difficulty modes, speed that grows with the score, saved high scores and a PyInstaller build.  \n<sub>Python · Pygame</sub>'
 C["en"]['certs'] = '<details>\n<summary><kbd>Certifications</kbd></summary>\n\n<br>\n\n**Completed**\n- ADsP · SQLD · CDS 빅데이터 전문가 과정\n- 2024 제주 스마트관광 빅데이터 해커톤 우수상 — Team Leader\n\n**In progress**\n- 투자자산운용사 (Investment Asset Manager)\n- 빅데이터분석기사 (Big Data Analytics Engineer) · 정보처리기사 (Engineer Information Processing)\n\n**Planned**\n- 리눅스마스터 1급 (Linux Master Level 1) · 정보보안기사 (Engineer Information Security)\n- 금융투자분석사 (Financial Investment Analyst)\n\n</details>'
 
 # ---- 2026-12 refresh: facts after launch (Nalbom 1.0.4 on both stores, site live in five languages)
@@ -1191,7 +1191,8 @@ def cta(L, m):
     write("cta-m", L, m, b, W, H)
 
 def showcase(lang):
-    return (f'<a href="{NALBOM_URL[lang]}"><img src="./assets/showcase-{lang}.webp" width="100%" alt="{CTA[lang]["shots"]}" /></a>')
+    return (f'<a href="{NALBOM_URL[lang]}"><picture><source media="{PHONE}" srcset="./assets/showcase-m-{lang}.webp" />'
+            f'<img src="./assets/showcase-{lang}.webp" width="100%" alt="{CTA[lang]["shots"]}" /></picture></a>')
 
 def build(lang):
     c = C[lang]
