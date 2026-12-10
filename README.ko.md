@@ -14,6 +14,10 @@
 
 <br>
 
+<a href="https://www.junixion.com/go/github"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-m-ko-dark.webp" /><source media="(max-width: 600px)" srcset="./assets/hero-m-ko-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-ko-dark.webp" /><img src="./assets/hero-ko-light.webp" width="100%" alt="날봄 받기: 아이폰, 아이패드, 맥, 안드로이드. 무료, 평생 이용권은 한 번 결제. 아이폰의 날봄: 한 줄로 일정 넣기, 홈 화면 위젯, 한 해 공휴일 한눈에, 종단간 암호화로 함께 보는 D-day" /></picture></a>
+
+<br>
+
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-now-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-now-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-now-ko-dark.svg" /><img src="./assets/section-now-ko-light.svg" width="100%" alt="01 Now" /></picture>
 
 <a href="https://junixion.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/now-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/now-ko-dark.svg" /><img src="./assets/now-ko-light.svg" width="100%" alt="2026년 11월 22일 App Store(174개 나라)·Google Play(178개 나라)에 나온 날봄과 회사 웹사이트 junixion.com" /></picture></a>
@@ -25,10 +29,6 @@
 <br>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-nalbom-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-nalbom-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-nalbom-ko-dark.svg" /><img src="./assets/section-nalbom-ko-light.svg" width="100%" alt="02 Nalbom" /></picture>
-
-<a href="https://www.junixion.com/nalbom"><picture><source media="(max-width: 600px)" srcset="./assets/showcase-m-ko.webp" /><img src="./assets/showcase-ko.webp" width="100%" alt="아이폰의 날봄: 한 줄로 일정 넣기, 홈 화면 위젯, 한 해 공휴일 한눈에, 종단간 암호화로 함께 보는 D-day" /></picture></a>
-
-<a href="https://www.junixion.com/nalbom"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/cta-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/cta-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-ko-dark.svg" /><img src="./assets/cta-ko-light.svg" width="100%" alt="날봄 받기: 아이폰, 아이패드, 맥, 안드로이드. 무료, 평생 이용권은 한 번 결제" /></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-m-ko-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-nalbom-m-ko-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-ko-dark.svg" /><img src="./assets/lead-nalbom-ko-light.svg" width="100%" alt="날봄은 챙겨야 할 날, 캘린더, 하루 메모, 직장인 도구를 한 앱에 담고 홈 화면과 잠금화면에 보여 줍니다. 아이폰, 아이패드, 맥(Apple 실리콘), 안드로이드에서 쓸 수 있어요." /></picture>
 

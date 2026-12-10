@@ -14,6 +14,10 @@
 
 <br>
 
+<a href="https://www.junixion.com/go/github-en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-m-en-dark.webp" /><source media="(max-width: 600px)" srcset="./assets/hero-m-en-light.webp" /><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.webp" /><img src="./assets/hero-en-light.webp" width="100%" alt="Get Nalbom: iPhone, iPad, Mac and Android. Free, plus a one-time lifetime pass. Nalbom on iPhone: add an event in one line, widgets on the home screen, the year of holidays on one page, D-days shared with end-to-end encryption" /></picture></a>
+
+<br>
+
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-now-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-now-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-now-dark.svg" /><img src="./assets/section-now-light.svg" width="100%" alt="01 Now" /></picture>
 
 <a href="https://junixion.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/now-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" /><img src="./assets/now-light.svg" width="100%" alt="Nalbom, out since November 22, 2026 on the App Store (174 countries) and Google Play (178 countries), and junixion.com, the company website" /></picture></a>
@@ -25,10 +29,6 @@
 <br>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/section-nalbom-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/section-nalbom-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/section-nalbom-dark.svg" /><img src="./assets/section-nalbom-light.svg" width="100%" alt="02 Nalbom" /></picture>
-
-<a href="https://www.junixion.com/nalbom/en"><picture><source media="(max-width: 600px)" srcset="./assets/showcase-m-en.webp" /><img src="./assets/showcase-en.webp" width="100%" alt="Nalbom on iPhone: add an event in one line, widgets on the home screen, the year of holidays on one page, D-days shared with end-to-end encryption" /></picture></a>
-
-<a href="https://www.junixion.com/nalbom/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/cta-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/cta-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg" /><img src="./assets/cta-light.svg" width="100%" alt="Get Nalbom: iPhone, iPad, Mac and Android. Free, plus a one-time lifetime pass" /></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-m-dark.svg" /><source media="(max-width: 600px)" srcset="./assets/lead-nalbom-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/lead-nalbom-dark.svg" /><img src="./assets/lead-nalbom-light.svg" width="100%" alt="Nalbom puts the dates you care about, your calendar, daily notes and everyday work tools into one app, and shows them on the home screen and lock screen. It runs on iPhone, iPad, Mac (Apple silicon) and Android." /></picture>
 
@@ -179,8 +179,8 @@ Pygame snake with three difficulty modes, speed that grows with the score, saved
 <br>
 
 **Completed**
-- ADsP · SQLD · CDS 빅데이터 전문가 과정
-- 2024 제주 스마트관광 빅데이터 해커톤 우수상 — Team Leader
+- ADsP (Advanced Data Analytics Semi-Professional) · SQLD (SQL Developer) · CDS Big Data Expert Program
+- Excellence Award, 2024 Jeju Smart Tourism Big Data Hackathon (제주 스마트관광 빅데이터 해커톤) — Team Leader
 
 **In progress**
 - 투자자산운용사 (Investment Asset Manager)

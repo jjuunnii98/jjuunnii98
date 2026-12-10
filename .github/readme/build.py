@@ -1114,11 +1114,11 @@ C["en"]['built'] = "| Area | What I did |\n|---|---|\n| **On-device first** | Al
 C["en"]['web_list'] = "- **Three languages**: Korean, English and Japanese, with a language menu in the header and Japanese line-breaking and fonts.\n- **Nalbom pages**: introduction, real app screenshots (light and dark, three languages), pricing table and FAQ.\n- **Legal pages written to match the app**: Nalbom's privacy policy and terms in three languages, updated with each app build. Facts that are unfavorable to users are shown in bold blue, one sentence per line.\n- **Invite and D-day links** for Nalbom: the secret key after `#` is only used inside the browser. No analytics, no forms, no referrer, not indexed.\n- **Small and quiet**: no database of its own, no visit analytics (Speed Insights only), light and dark modes.\n- **Checked on every change**: GitLab CI runs typecheck, lint, build and a Lighthouse gate.\n- **Now**: in a review period. The legal pages, app links and press images stay public."
 C["en"]['research'] = '**Survival Analysis of Corporate Delisting Risk in the Korean Stock Market**  \nCox Proportional Hazards and Accelerated Failure Time Models — KOSPI/KOSDAQ Panel Data (2000–2023)\n\n📄 [SSRN Working Paper](https://papers.ssrn.com/abstract=6656258) · Submitted April 2026\n\n> *Static scoring models (Altman Z-score, logistic regression) treat failure as a yes-or-no outcome and drop censored observations. This paper uses event-history methods instead.*\n\n- Builds a KRX survival dataset: 365 firms, 158 delisting events, a 276-month window (DART + FinanceDataReader)\n- Compares Kaplan-Meier, Cox PH and Weibull / Log-Normal / Log-Logistic AFT models\n- Adds a heteroscedastic AFT extension that captures the variance gap between market segments\n\n| Finding | Result |\n|---|---|\n| Model discrimination | **C-index = 0.738**, close to the Shumway (2001) US benchmark (C ≈ 0.74) |\n| Strongest predictor | 12-month momentum: HR = 0.496, p = 0.001 |\n| Volatility | Price volatility: HR = 1.827, p = 0.004 |\n| Best specification | Weibull AFT with ancillary scale: AIC = 1620.6, ΔAIC = 318.1 (p < 0.001) |\n| Market difference | KOSDAQ vs. KOSPI log-rank χ² = 10.57, p = 0.001 |\n\n`survival analysis` `Cox PH` `AFT` `KRX` `KOSPI` `KOSDAQ` `DART` `empirical research`\n\n**Next**: continuous-time hazard models with time-varying baselines and regime conditioning.'
 C["en"]['projects_more'] = '**[Survival Analysis — KRX](https://github.com/jjuunnii98/survival-analysis-finance)**  \nCode for the SSRN paper above. 365 KRX firms, 2000–2023, 43.3% event rate. Kaplan-Meier, Cox PH (C-index 0.738) and AFT models with a heteroscedastic extension. Reproduces every table and figure in the paper.  \n<sub>Python · lifelines · pandas</sub>\n\n**JunixionLM** *(private · personal research)*  \nA decoder-only Transformer written from scratch in PyTorch, with no pre-trained weights: RMSNorm, RoPE, Grouped Query Attention, KV cache and a SwiGLU FFN. Three sizes (about 14M, 162M and 489M). The 162M model was trained on 817M tokens (wikitext-103 and Korean/English Wikipedia) to step 50,000, avg loss 1.6946, on Kaggle T4 ×2.  \n<sub>PyTorch · Python · Hugging Face</sub>\n\n**[Crypto Drawdown Survival Demo](https://github.com/jjuunnii98/crypto-risk-scoring-demo)**  \nA Cox PH model for 24-hour drawdowns (> 3%) on live Binance data, C-index 0.862. 16 features (RSI, Bollinger, MACD, VWAP gap, ATR, Garman-Klass, Sortino, rolling MDD, funding-rate z-score). 40 passing tests.  \n<sub>Python · FastAPI · lifelines</sub>\n\n**[End-to-End ML Analytics System](https://github.com/jjuunnii98/end-to-end-ml-analytics-system)**  \nTelco churn prediction as a production ML system. Random Forest (ROC-AUC 0.83) with data validation, feature engineering, artifact-based inference and a Dockerized FastAPI.  \n<sub>Python · scikit-learn · Docker</sub>\n\n**[Graduate ML Portfolio](https://github.com/jjuunnii98/grad-portfolio-ml)** <sub>[live api ↗](https://survival-api.onrender.com/docs)</sub>  \nBreast cancer survival analysis on METABRIC (1,353 patients). Penalized Cox PH, validation C-index 0.638, deployed as a FastAPI service.  \n<sub>Python · lifelines · FastAPI</sub>\n\n**[SQL Analytics Portfolio](https://github.com/jjuunnii98/sql-analytics-portfolio)**  \nPostgreSQL 16 on 9 assets × 5 years (13,489 rows): 18 analyses in pure SQL, from window functions to Sharpe ratio, max drawdown, RSI and VWAP. yfinance → CSV → PostgreSQL → Makefile → Python tests.  \n<sub>PostgreSQL · SQL</sub>\n\n**[Python Analysis Lab](https://github.com/jjuunnii98/python-analysis-lab)**  \nThree domains, each in four notebooks (EDA → features → model → insights): retail segmentation and churn, time-series indicators and backtests, and healthcare risk classification with XGBoost and SHAP.  \n<sub>Python · Jupyter</sub>\n\n**[Python Snake Game](https://github.com/jjuunnii98/python-snake-game)**  \nPygame snake with three difficulty modes, speed that grows with the score, saved high scores and a PyInstaller build.  \n<sub>Python · Pygame</sub>'
-C["en"]['certs'] = '<details>\n<summary><kbd>Certifications</kbd></summary>\n\n<br>\n\n**Completed**\n- ADsP · SQLD · CDS 빅데이터 전문가 과정\n- 2024 제주 스마트관광 빅데이터 해커톤 우수상 — Team Leader\n\n**In progress**\n- 투자자산운용사 (Investment Asset Manager)\n- 빅데이터분석기사 (Big Data Analytics Engineer) · 정보처리기사 (Engineer Information Processing)\n\n**Planned**\n- 리눅스마스터 1급 (Linux Master Level 1) · 정보보안기사 (Engineer Information Security)\n- 금융투자분석사 (Financial Investment Analyst)\n\n</details>'
+C["en"]['certs'] = '<details>\n<summary><kbd>Certifications</kbd></summary>\n\n<br>\n\n**Completed**\n- ADsP (Advanced Data Analytics Semi-Professional) · SQLD (SQL Developer) · CDS Big Data Expert Program\n- Excellence Award, 2024 Jeju Smart Tourism Big Data Hackathon (제주 스마트관광 빅데이터 해커톤) — Team Leader\n\n**In progress**\n- 투자자산운용사 (Investment Asset Manager)\n- 빅데이터분석기사 (Big Data Analytics Engineer) · 정보처리기사 (Engineer Information Processing)\n\n**Planned**\n- 리눅스마스터 1급 (Linux Master Level 1) · 정보보안기사 (Engineer Information Security)\n- 금융투자분석사 (Financial Investment Analyst)\n\n</details>'
 
 # ---- 2026-12 refresh: facts after launch (Nalbom 1.0.4 on both stores, site live in five languages)
 
-NALBOM_URL = {"en": "https://www.junixion.com/nalbom/en", "ko": "https://www.junixion.com/nalbom"}
+NALBOM_URL = {"en": "https://www.junixion.com/go/github-en", "ko": "https://www.junixion.com/go/github"}
 
 C["en"]['built'] = """| Area | What I did |
 |---|---|
@@ -1165,34 +1165,14 @@ CTA = {
             shots="아이폰의 날봄: 한 줄로 일정 넣기, 홈 화면 위젯, 한 해 공휴일 한눈에, 종단간 암호화로 함께 보는 D-day"),
 }
 
-def _btn(c, x, y, w, h, label, size):
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="url(#accg)"/>'
-            f'<rect x="{x}" y="{y}" width="{w}" height="{h/2}" rx="{h/4}" fill="#FFFFFF" fill-opacity="0.10"/>'
-            f'<text x="{x+w/2-9}" y="{y+h/2+size*0.36:.1f}" text-anchor="middle" font-size="{size}" font-weight="650" fill="#FFFFFF">{esc(label)}</text>'
-            f'<path d="M{x+w-34} {y+h/2+5} l9 -9 M{x+w-32} {y+h/2-4} h7 v7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
-
-def cta(L, m):
-    c, t = T[m], CTA[L]
-    W, H = 1280, 112
-    b = box(c, 0, 0, W, H)
-    b += dot(c, 40, 46, "live")
-    b += f'<text x="58" y="52" font-size="23" font-weight="650" letter-spacing="-0.4" fill="{c["ink"]}">{esc(t["title"])}</text>'
-    fam = MONO if L == "en" else SANS
-    b += f'<text x="40" y="80" font-family="{fam}" font-size="{14.5 if L == "en" else 15.5}" fill="{c["faint"]}">{esc(t["sub"])}</text>'
-    b += _btn(c, W - 40 - 236, 30, 236, 52, t["btn"], 19)
-    write("cta", L, m, b, W, H)
-    W, H = 640, 236
-    b = box(c, 0, 0, W, H)
-    b += dot(c, 34, 46, "live")
-    b += f'<text x="52" y="54" font-size="30" font-weight="650" letter-spacing="-0.5" fill="{c["ink"]}">{esc(t["title"])}</text>'
-    lines = t["sub"].split("  ·  ")
-    b += mtext(34, 92, lines, 19, c["faint"], 28, mono=(L == "en"))
-    b += _btn(c, 34, 150, W - 68, 60, t["btn"], 23)
-    write("cta-m", L, m, b, W, H)
-
-def showcase(lang):
-    return (f'<a href="{NALBOM_URL[lang]}"><picture><source media="{PHONE}" srcset="./assets/showcase-m-{lang}.webp" />'
-            f'<img src="./assets/showcase-{lang}.webp" width="100%" alt="{CTA[lang]["shots"]}" /></picture></a>')
+def hero(lang):
+    """Nalbom spotlight drawn by hero.py from the live App Store screenshots."""
+    a = f"./assets/hero"
+    return (f'<a href="{NALBOM_URL[lang]}"><picture>'
+            f'<source media="{PHONE} and (prefers-color-scheme: dark)" srcset="{a}-m-{lang}-dark.webp" />'
+            f'<source media="{PHONE}" srcset="{a}-m-{lang}-light.webp" />'
+            f'<source media="(prefers-color-scheme: dark)" srcset="{a}-{lang}-dark.webp" />'
+            f'<img src="{a}-{lang}-light.webp" width="100%" alt="{CTA[lang]["alt"]}. {CTA[lang]["shots"]}" /></picture></a>')
 
 def build(lang):
     c = C[lang]
@@ -1211,6 +1191,10 @@ def build(lang):
 
 <br>
 
+{hero(lang)}
+
+<br>
+
 {S('now', '01 Now')}
 
 <a href="https://junixion.com">{pic('now', c['now_alt'], lang)}</a>
@@ -1222,10 +1206,6 @@ def build(lang):
 <br>
 
 {S('nalbom', '02 Nalbom')}
-
-{showcase(lang)}
-
-{pic('cta', CTA[lang]['alt'], lang, link=NALBOM_URL[lang])}
 
 {pic('lead-nalbom', c['nalbom_intro'], lang)}
 
@@ -1320,7 +1300,7 @@ def build_assets():
             for p in TX[L]["projects"]:
                 project(L, m, *p)
             grid(L, m, "web", WEB[L]); research(L, m); stack(L, m); about(L, m)
-            lead(L, m, "nalbom"); lead(L, m, "web"); cta(L, m)
+            lead(L, m, "nalbom"); lead(L, m, "web")
     build_mobile()
 
 
